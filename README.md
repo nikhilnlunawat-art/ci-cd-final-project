@@ -36,3 +36,13 @@ Licensed under the Apache License. See [LICENSE](/LICENSE)
 Skills Network
 
 ## <h3 align="center"> © IBM Corporation 2023. All rights reserved. <h3/>
+## Project Name
+
+CI/CD Final Project using GitHub Actions, Tekton and OpenShift
+
+## Project Overview
+
+This project implements a complete CI/CD pipeline
+for a Python application using GitHub Actions,
+Flake8 linting, Nose unit testing, Tekton tasks,
+and OpenShift deployment.
